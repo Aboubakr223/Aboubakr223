@@ -1,0 +1,74 @@
+<h1 align="center">Salut, moi c'est Aboubakr 👋</h1>
+<h3 align="center">Étudiant en Développement & Data · Passionné d'électronique et de domotique</h3>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/aboubakr-s-sidibe-4b6084229/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:sidibeaboubakrsidick@gmail.com"><img src="https://img.shields.io/badge/Email-1B1F23?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Amiens-France-2E7D32?style=for-the-badge" alt="Amiens, France"/>
+</p>
+
+---
+
+## 🧑‍💻 À propos
+
+- 🎓 En **Bachelor 2 Développement & Data** à **La Manu Grande École** (Amiens)
+- 🔌 Certifié **Arduino – Electronics and Physical Computing** (2026)
+- 🏠 J'aime faire le lien entre le **code et le monde physique** : capteurs, domotique, objets connectés
+- 🌍 Intéressé par l'**éco-conception** et l'**innovation technologique en Afrique**
+- 🗣️ Français, bambara · anglais technique
+
+> 📢 **Je recherche un stage de 13 semaines (du 26 avril au 23 juillet 2027)** en développement web ou data, en Hauts-de-France ou Île-de-France.
+
+---
+
+## 🛠️ Compétences
+
+**Langages & développement**
+
+![Java](https://img.shields.io/badge/Java-1B1F23?style=flat-square&logo=openjdk&logoColor=white)
+![C++ Arduino](https://img.shields.io/badge/C++%20(Arduino)-1B1F23?style=flat-square&logo=cplusplus&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-1B1F23?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1B1F23?style=flat-square&logo=css3&logoColor=white)
+![Sass](https://img.shields.io/badge/Sass-1B1F23?style=flat-square&logo=sass&logoColor=white)
+
+**CMS, design & 3D**
+
+![WordPress](https://img.shields.io/badge/WordPress-1B1F23?style=flat-square&logo=wordpress&logoColor=white)
+![Elementor](https://img.shields.io/badge/Elementor-1B1F23?style=flat-square&logo=elementor&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-1B1F23?style=flat-square&logo=figma&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-1B1F23?style=flat-square&logo=blender&logoColor=white)
+
+**Électronique & outils**
+
+![Arduino](https://img.shields.io/badge/Arduino-1B1F23?style=flat-square&logo=arduino&logoColor=white)
+![Git](https://img.shields.io/badge/Git-1B1F23?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-1B1F23?style=flat-square&logo=github&logoColor=white)
+
+**Concepts :** programmation orientée objet, UML (diagrammes de classes), héritage, interfaces, design patterns (Singleton)
+
+---
+
+## 🚀 Projets
+
+| Projet | Description | Techno |
+|---|---|---|
+| 🚨 **[Alarme à détection de mouvement](https://github.com/Aboubakr223/arduino-pir-alarm)** | Système d'alarme avec capteur de mouvement PIR et buzzer | Arduino |
+| 🔐 **[Lecteur d'empreinte digitale](https://github.com/Aboubakr223/arduino-fingerprint-access)** | Capteur AS608 : LED verte si l'empreinte est reconnue, LED rouge sinon | Arduino |
+| 🎬 **Mon ciné** | Gestion de films, salles, séances et réservations en POO | Java |
+| 🚚 **[SpeedyDelivery](https://github.com/Aboubakr223/SpeedDelivery-V2)** | Modélisation d'une flotte de livraison (drones, vélos cargo, camions) avec interfaces | Java · UML |
+| ⚔️ **[Gestion de personnages](https://github.com/Aboubakr223/Fantasy)** | Héros Warrior / Mage / Archer, équipement et GameManager singleton | POO · HTML/CSS |
+| 🎲 **La ludothèque** | Site WordPress avec types de contenu personnalisés (CPT) et ACF | WordPress · Elementor |
+| ⚡ **Voltrobe Animation** | Animation 3D avec effets électriques et décor | Blender |
+
+---
+
+## 📊 Statistiques GitHub
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Aboubakr223&show_icons=true&theme=github_dark&hide_border=true&title_color=2EA043&icon_color=2EA043" alt="Stats GitHub"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aboubakr223&layout=compact&theme=github_dark&hide_border=true&title_color=2EA043" alt="Langages les plus utilisés"/>
+</p>
+
+---
+
+<p align="center"><i>« Du code au circuit : je construis des choses qui réagissent au monde réel. »</i></p>
