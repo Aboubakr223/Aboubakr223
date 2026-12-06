@@ -53,7 +53,7 @@
 
 ### 🏠 Système domotique sécurisé à 4 authentifications + interface web de contrôle
 
-Je développe actuellement un **système domotique complet**, du matériel jusqu'au logiciel, piloté par un **ESP32**.
+Je développe actuellement un **système domotique complet**, du matériel jusqu'au logiciel, piloté par un **ESP32**. Le tout fonctionne sur **batterie lithium rechargeable** : le système est **totalement autonome en énergie** 🔋.
 
 #### 💻 L'interface logicielle : le cœur du projet
 
@@ -77,7 +77,7 @@ La partie dont je suis le plus fier est l'**application web** qui permet de **co
 
 #### 🔧 Matériel
 
-**ESP32** · **ESP32-CAM** · capteur d'empreinte · clavier tactile · lecteur RFID · capteur de mouvement PIR · écran OLED
+**ESP32** · **ESP32-CAM** · capteur d'empreinte · clavier tactile · lecteur RFID · capteur de mouvement PIR · écran OLED · batterie lithium rechargeable
 
 > 🚧 Projet en cours de développement : le code et la documentation arriveront bientôt sur GitHub.
 
