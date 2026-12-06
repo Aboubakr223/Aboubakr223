@@ -14,10 +14,10 @@
 - 🎓 En **Bachelor 2 Développement & Data** à **La Manu Grande École** (Amiens)
 - 🔌 Certifié **Arduino – Electronics and Physical Computing** (2026)
 - 🏠 J'aime faire le lien entre le **code et le monde physique** : capteurs, domotique, objets connectés
-- 🌍 Intéressé par l'**éco-conception** et l'**innovation technologique en Afrique**
-- 🗣️ Français, bambara · anglais technique
+- 🌍 Intéressé par l'**éco-conception** et l'**innovation industrielle**
+- 🗣️ Français · anglais technique
 
-> 📢 **Je recherche un stage de 13 semaines (du 26 avril au 23 juillet 2027)** en développement web ou data, en Hauts-de-France ou Île-de-France.
+> 📢 **Je recherche un stage de 12 semaines (du 26 avril au 23 juillet 2027)** en développement web ou data, en Hauts-de-France ou Île-de-France.
 
 ---
 
