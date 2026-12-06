@@ -14,10 +14,10 @@
 - 🎓 En **Bachelor 2 Développement & Data** à **La Manu Grande École** (Amiens)
 - 🔌 Certifié **Arduino – Electronics and Physical Computing** (2026)
 - 🏠 J'aime faire le lien entre le **code et le monde physique** : capteurs, domotique, objets connectés
-- 🌍 Intéressé par l'**éco-conception** et l'**innovation industrielle**
-- 🗣️ Français · anglais technique
+- 🌍 Intéressé par l'**éco-conception** et l'**innovation technologique en Afrique**
+- 🗣️ Français, bambara · anglais technique
 
-> 📢 **Je recherche un stage de 12 semaines (du 26 avril au 23 juillet 2027)** en développement web ou data, en Hauts-de-France ou Île-de-France.
+> 📢 **Je recherche un stage de 13 semaines (du 26 avril au 23 juillet 2027)** en développement web ou data, en Hauts-de-France ou Île-de-France.
 
 ---
 
@@ -77,7 +77,7 @@ La partie dont je suis le plus fier est l'**application web** qui permet de **co
 
 #### 🔧 Matériel
 
-**ESP32** · **ESP32-CAM** · capteur d'empreinte · clavier tactile · lecteur RFID · capteur de mouvement PIR · écran OLED · batterie lithium rechargeable
+**ESP32** · **ESP32-CAM** · capteur d'empreinte · clavier tactile · lecteur RFID · capteur de mouvement PIR · alarme buzzer · LED · écran OLED · module d'alimentation MB102 · batterie lithium rechargeable
 
 > 🚧 Projet en cours de développement : le code et la documentation arriveront bientôt sur GitHub.
 
