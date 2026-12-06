@@ -41,6 +41,7 @@
 **Électronique & outils**
 
 ![Arduino](https://img.shields.io/badge/Arduino-1B1F23?style=flat-square&logo=arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-1B1F23?style=flat-square&logo=espressif&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-1B1F23?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-1B1F23?style=flat-square&logo=github&logoColor=white)
 
@@ -48,17 +49,37 @@
 
 ---
 
-## 🚀 Projets
+## 🚀 Projet en cours
 
-| Projet | Description | Techno |
-|---|---|---|
-| 🚨 **[Alarme à détection de mouvement](https://github.com/Aboubakr223/arduino-pir-alarm)** | Système d'alarme avec capteur de mouvement PIR et buzzer | Arduino |
-| 🔐 **[Lecteur d'empreinte digitale](https://github.com/Aboubakr223/arduino-fingerprint-access)** | Capteur AS608 : LED verte si l'empreinte est reconnue, LED rouge sinon | Arduino |
-| 🎬 **Mon ciné** | Gestion de films, salles, séances et réservations en POO | Java |
-| 🚚 **[SpeedyDelivery](https://github.com/Aboubakr223/SpeedDelivery-V2)** | Modélisation d'une flotte de livraison (drones, vélos cargo, camions) avec interfaces | Java · UML |
-| ⚔️ **[Gestion de personnages](https://github.com/Aboubakr223/Fantasy)** | Héros Warrior / Mage / Archer, équipement et GameManager singleton | POO · HTML/CSS |
-| 🎲 **La ludothèque** | Site WordPress avec types de contenu personnalisés (CPT) et ACF | WordPress · Elementor |
-| ⚡ **Voltrobe Animation** | Animation 3D avec effets électriques et décor | Blender |
+### 🏠 Système domotique sécurisé à 4 authentifications + interface web de contrôle
+
+Je développe actuellement un **système domotique complet**, du matériel jusqu'au logiciel, piloté par un **ESP32**.
+
+#### 💻 L'interface logicielle : le cœur du projet
+
+La partie dont je suis le plus fier est l'**application web** qui permet de **contrôler et superviser tout le système à distance, depuis Internet** :
+
+- 🌐 **Accès à distance** depuis un navigateur, sur ordinateur ou smartphone
+- 🎛️ **Tableau de bord** pour piloter le système et voir son état en temps réel
+- 📷 **Visualisation de la caméra** ESP32-CAM depuis l'interface
+- 🚶 **Alertes** lorsque le capteur de mouvement détecte une présence
+- 👥 **Gestion des accès** : les utilisateurs et leurs moyens d'authentification
+- 📜 **Historique** des entrées et des événements
+
+#### 🔐 Les 4 modes d'authentification
+
+| Mode | Composant |
+|---|---|
+| 👆 Empreinte digitale | Capteur d'empreinte AS608 |
+| 🔢 Code PIN | Clavier tactile |
+| 💳 Badge | Lecteur RFID |
+| 🌐 À distance | Interface web |
+
+#### 🔧 Matériel
+
+**ESP32** · **ESP32-CAM** · capteur d'empreinte · clavier tactile · lecteur RFID · capteur de mouvement PIR · écran OLED
+
+> 🚧 Projet en cours de développement : le code et la documentation arriveront bientôt sur GitHub.
 
 ---
 
