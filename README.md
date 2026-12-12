@@ -87,7 +87,7 @@ La partie dont je suis le plus fier est l'**application web** qui permet de **co
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Aboubakr223&show_icons=true&theme=github_dark&hide_border=true&title_color=2EA043&icon_color=2EA043" alt="Stats GitHub"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aboubakr223&layout=compact&theme=github_dark&hide_border=true&title_color=2EA043" alt="Langages les plus utilisés"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aboubakr223&layout=compact&langs_count=8&theme=github_dark&hide_border=true&title_color=2EA043" alt="Langages les plus utilisés"/>
 </p>
 
 ---
