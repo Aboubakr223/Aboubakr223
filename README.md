@@ -91,10 +91,6 @@ La partie dont je suis le plus fier est l'**application web** qui permet de **co
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aboubakr223&layout=compact&langs_count=8&hide=shell,powershell&theme=github_dark&hide_border=true&title_color=2EA043&v=2" alt="Langages les plus utilisés"/>
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Aboubakr223&theme=dark&background=0D1117&hide_border=true&ring=2EA043&fire=2EA043&currStreakNum=2EA043&locale=fr" alt="Contributions totales et séries"/>
-</p>
-
 ---
 
 <p align="center"><i>« Du code au circuit : je construis des choses qui réagissent au monde réel. »</i></p>
