@@ -46,8 +46,6 @@
 ![Git](https://img.shields.io/badge/Git-1B1F23?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-1B1F23?style=flat-square&logo=github&logoColor=white)
 
-**Contributions :** [axelmonc/1PRJ1_mdp](https://github.com/axelmonc/1PRJ1_mdp) (Python)
-
 **Concepts :** programmation orientée objet, UML (diagrammes de classes), héritage, interfaces, design patterns (Singleton)
 
 ---
@@ -90,7 +88,7 @@ La partie dont je suis le plus fier est l'**application web** qui permet de **co
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Aboubakr223&show_icons=true&theme=github_dark&hide_border=true&title_color=2EA043&icon_color=2EA043" alt="Stats GitHub"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aboubakr223&layout=compact&langs_count=8&hide=shell,powershell&theme=github_dark&hide_border=true&title_color=2EA043" alt="Langages les plus utilisés"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aboubakr223&layout=compact&langs_count=8&hide=shell,powershell&theme=github_dark&hide_border=true&title_color=2EA043&v=2" alt="Langages les plus utilisés"/>
 </p>
 
 ---
