@@ -87,11 +87,7 @@ La partie dont je suis le plus fier est l'**application web** qui permet de **co
 ## 📊 Statistiques GitHub
 
 <p align="center">
-  <img align="top" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fcommits%3Fq%3Dauthor%3AAboubakr223%26per_page%3D1&query=%24.total_count&label=Commits%20au%20total&style=for-the-badge&color=2EA043&labelColor=1B1F23&logo=git&logoColor=white" alt="Commits au total"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Aboubakr223&show_icons=true&hide=commits&theme=github_dark&hide_border=true&title_color=2EA043&icon_color=2EA043" alt="Stats GitHub"/>
-</p>
-
-<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Aboubakr223&show_icons=true&theme=github_dark&hide_border=true&title_color=2EA043&icon_color=2EA043" alt="Stats GitHub"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aboubakr223&layout=compact&langs_count=8&hide=shell,powershell&theme=github_dark&hide_border=true&title_color=2EA043&v=2" alt="Langages les plus utilisés"/>
 </p>
 
